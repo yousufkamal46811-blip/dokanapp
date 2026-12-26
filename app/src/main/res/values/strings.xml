@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">আমার দোকান প্রো</string>
+    <string name="cd_scanner">বারকোড ও QR স্ক্যানার</string>
+    <string name="cd_torch">ফ্ল্যাশলাইট টগল করুন</string>
+    <string name="cd_reset_count">স্ক্যান কাউন্ট রিসেট করুন</string>
+    <string name="cd_back">ফিরে যান</string>
+    <string name="cd_whatsapp">হোয়াটসঅ্যাপে পাঠান</string>
+    <string name="cd_call">কল করুন</string>
+    <string name="cd_print">থার্মাল প্রিন্ট করুন</string>
+    <string name="cd_pdf">PDF মেমো তৈরি করুন</string>
+    <string name="cd_voice">AI ভয়েস/টেক্সট এন্ট্রি</string>
+    <string name="cd_ocr">মেমো ছবি OCR স্ক্যান</string>
+    <string name="cd_add">নতুন যোগ করুন</string>
+    <string name="cd_search">খুঁজুন</string>
+    <string name="cd_lock">অ্যাপ লক</string>
+    <string name="cd_settings">সেটিংস</string>
+</resources>

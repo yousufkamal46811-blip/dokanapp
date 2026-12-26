@@ -1,0 +1,6 @@
+{
+  "name": "আমার দোকান প্রো",
+  "description": "অফলাইন-ফার্স্ট বাংলা POS, লাইভ QR/বারকোড স্ক্যানার, ইনভেন্টরি, বাকি খাতা, সাবস্ক্রিপশন ট্র্যাকার, AI ভয়েস/OCR এন্ট্রি ও থার্মাল প্রিন্টিং অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
